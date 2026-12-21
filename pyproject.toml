@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stateful-agent-harness"
+version = "0.1.0"
+description = "A reliable execution harness for stateful LLM agents with confirmation binding, optimistic concurrency control, fault injection, and side-effect-aware evaluation."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+training = [
+    "torch>=2.4.0",
+    "transformers>=4.51.0",
+    "peft>=0.14.0",
+    "bitsandbytes>=0.43.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stateful_harness*"]

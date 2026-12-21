@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Sealed holdout scenarios, upstream clone, checkpoints & raw dumps
+stateful_harness/holdout_scenarios.json
+stateful_harness/data/
+upstream/
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.failures.jsonl
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

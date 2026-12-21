@@ -1,0 +1,29 @@
+{
+  "split": "holdout",
+  "status": "sealed",
+  "file": "holdout_scenarios.json",
+  "sha256": "dd2f163fbb1cc0e06d1aae74f4e2205e01940ba2fcff686c338f7224fb4c3501",
+  "total": 40,
+  "operations": {
+    "cancel_pending_order": {
+      "total": 20,
+      "categories": {
+        "clarify": 4,
+        "direct": 4,
+        "fault": 4,
+        "policy": 4,
+        "revision": 4
+      }
+    },
+    "modify_pending_order_address": {
+      "total": 20,
+      "categories": {
+        "clarify": 4,
+        "direct": 4,
+        "fault": 4,
+        "policy": 4,
+        "revision": 4
+      }
+    }
+  }
+}
